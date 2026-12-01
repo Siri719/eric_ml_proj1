@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+runs/
+weights/pretrained/*.pt
+weights/trained/*.pt
+weights/optimized/*.onnx
+data/raw/*
+!data/raw/.gitkeep
+data/cone_barrier_stop/
+results/eval/bench/
+results/eval/val_runs/
+.idea/
+venv/
+.venv/
+*.mp4

@@ -1,0 +1,13 @@
+torch
+torchvision
+ultralytics>=8.3
+opencv-python
+streamlit>=1.40
+onnx
+onnxruntime
+matplotlib
+pandas
+tabulate
+pyyaml
+# Only needed for downloading Open Images (step 5):   pip install fiftyone
+# Only needed for the Roboflow API option:            pip install roboflow
